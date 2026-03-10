@@ -29,6 +29,12 @@ header {
   margin-bottom: 3rem;
 }
 
+header div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
 .portrait {
   width: 5rem;
   height: 5rem;
@@ -88,7 +94,6 @@ h2 {
   font-weight: 600;
   margin-bottom: 0.8rem;
 }
-
 section {
   margin-bottom: 3.5rem;
 }
