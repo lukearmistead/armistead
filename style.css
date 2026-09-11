@@ -51,6 +51,13 @@ header div {
   margin-bottom: 3.5rem;
 }
 
+.map {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  margin-top: 0.75rem;
+}
+
 .photos {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
